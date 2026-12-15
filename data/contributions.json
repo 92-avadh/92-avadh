@@ -1,9 +1,9 @@
 {
   "username": "92-avadh",
   "total_contributions": 650,
-  "current_streak": 140,
+  "current_streak": 0,
   "longest_streak": 140,
-  "total_days": 365,
+  "total_days": 367,
   "days": [
     {
       "date": "2025-12-14",
@@ -1829,6 +1829,16 @@
       "date": "2026-12-13",
       "level": 1,
       "count": 2
+    },
+    {
+      "date": "2026-12-14",
+      "level": 0,
+      "count": 0
+    },
+    {
+      "date": "2026-12-15",
+      "level": 0,
+      "count": 0
     }
   ]
 }
