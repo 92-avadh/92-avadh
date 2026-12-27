@@ -1,45 +1,10 @@
 {
   "username": "92-avadh",
-  "total_contributions": 674,
-  "current_streak": 12,
+  "total_contributions": 672,
+  "current_streak": 13,
   "longest_streak": 140,
-  "total_days": 371,
+  "total_days": 365,
   "days": [
-    {
-      "date": "2025-12-21",
-      "level": 1,
-      "count": 2
-    },
-    {
-      "date": "2025-12-22",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-12-23",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-12-24",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-12-25",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-12-26",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-12-27",
-      "level": 1,
-      "count": 2
-    },
     {
       "date": "2025-12-28",
       "level": 0,
@@ -1857,6 +1822,11 @@
     },
     {
       "date": "2026-12-26",
+      "level": 1,
+      "count": 2
+    },
+    {
+      "date": "2026-12-27",
       "level": 1,
       "count": 2
     }
